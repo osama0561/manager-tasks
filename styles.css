@@ -303,6 +303,10 @@ html, body {
   box-shadow: 0 4px 14px rgba(138,240,230,.25); transition: all .15s;
 }
 .reco__btn:hover { transform: translateY(-1px); box-shadow: 0 7px 18px rgba(138,240,230,.4); }
+.reco__btn--cta {
+  display: block; align-self: center; margin: 18px auto 0; text-align: center;
+  font-size: 15px; padding: 12px 28px;
+}
 
 /* Welcome / thank-you */
 .center { text-align: center; }

@@ -346,11 +346,11 @@ function renderThankYou(q) {
             <span class="reco__body">
               <span class="reco__course">${s.course}</span>
               <span class="reco__note">${t(s.note)}</span>
-              ${s.url ? `<a class="reco__btn" href="${s.url}" target="_blank" rel="noopener">${t(UI.startBtn)}</a>` : ""}
             </span>
           </li>`
         ).join("")}
       </ol>
+      <a class="reco__btn reco__btn--cta" href="https://www.skool.com/automation-8084/classroom" target="_blank" rel="noopener">${t(UI.startBtn)}</a>
     </div>`;
 
   wrap.innerHTML = `
